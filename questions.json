@@ -1,0 +1,254 @@
+[
+  {
+    "id": "q1",
+    "pergunta": "Qual o método de separação mais adequado para separar uma mistura de água e areia, como a ilustrada na imagem?",
+    "opcoes": [
+      "Filtração",
+      "Decantação",
+      "Evaporação",
+      "Destilação"
+    ],
+    "respostaCorreta": "Decantação",
+    "imagem": "decantacao_agua_areia.png",
+    "feedbackCorreto": "Parabéns! Você acertou! A decantação é o método ideal para separar misturas heterogêneas de um líquido com um sólido (ou entre dois líquidos imiscíveis) que possuem densidades diferentes. A areia, sendo mais densa, irá se depositar no fundo, permitindo a separação da água.",
+    "feedbackIncorreto": "Ops, essa não foi a resposta correta. Para separar água e areia, a decantação é o método mais adequado. Ele permite que o sólido (areia) se deposite no fundo do recipiente devido à sua densidade maior, para então o líquido (água) ser cuidadosamente removido. A filtração seria uma etapa posterior ou para partículas menores."
+  },
+  {
+    "id": "q2",
+    "pergunta": "A imagem representa um processo comum no dia a dia. Qual método de separação de misturas é ilustrado?",
+    "opcoes": [
+      "Filtração",
+      "Peneiração",
+      "Sedimentação",
+      "Centrifugação"
+    ],
+    "respostaCorreta": "Filtração",
+    "imagem": "filtracao_cafe.png",
+    "feedbackCorreto": "Excelente! O preparo do café utiliza o método de filtração. A água quente passa pelo pó de café retido no filtro, separando o líquido (café) do sólido (pó).",
+    "feedbackIncorreto": "Quase lá! O processo ilustrado, comum no preparo do preparo do café, é a filtração. Este método é usado para separar um componente sólido que está disperso em um líquido, fazendo com que o líquido passe por um material poroso (o filtro), que retém o sólido."
+  },
+  {
+    "id": "q3",
+    "pergunta": "O processo ilustrado na imagem é fundamental na produção de qual substância a partir da água do mar?",
+    "opcoes": [
+      "Açúcar",
+      "Sal de cozinha",
+      "Óleo",
+      "Álcool"
+    ],
+    "respostaCorreta": "Sal de cozinha",
+    "imagem": "evaporacao_salinas.png",
+    "feedbackCorreto": "Correto! A evaporação da água do mar em salinas é o principal método para a obtenção do sal de cozinha. A água evapora, e o sal, que é um sólido, permanece.",
+    "feedbackIncorreto": "Incorreto. A imagem mostra o processo de evaporação em salinas, onde a água do mar é aquecida pelo sol até evaporar, deixando para trás os cristais de sal de cozinha."
+  },
+  {
+    "id": "q4",
+    "pergunta": "O funil de separação (ou funil de bromo) mostrado na imagem é usado para separar qual tipo de mistura?",
+    "opcoes": [
+      "Sólido-líquido homogênea",
+      "Líquido-líquido homogênea",
+      "Líquido-líquido heterogênea",
+      "Sólido-sólido heterogênea"
+    ],
+    "respostaCorreta": "Líquido-líquido heterogênea",
+    "imagem": "funil_separacao_oleo_agua.png",
+    "feedbackCorreto": "Muito bem! O funil de separação é utilizado para separar líquidos que não se misturam (líquidos imiscíveis), como água e óleo, em uma mistura heterogênea.",
+    "feedbackIncorreto": "Não foi dessa vez. O funil de separação é ideal para separar duas fases líquidas que não se misturam, ou seja, para misturas líquido-líquido heterogêneas."
+  },
+  {
+    "id": "q5",
+    "pergunta": "Analise a imagem. A diferença entre a representação da 'Substância Pura' e da 'Mistura' está na:",
+    "opcoes": [
+      "Cor das moléculas",
+      "Quantidade de moléculas",
+      "Variedade de tipos de moléculas",
+      "Tamanho das moléculas"
+    ],
+    "respostaCorreta": "Variedade de tipos de moléculas",
+    "imagem": "moleculas_substancia_mistura.png",
+    "feedbackCorreto": "Isso mesmo! Uma substância pura é composta por apenas um tipo de molécula, enquanto uma mistura contém dois ou mais tipos diferentes de moléculas.",
+    "feedbackIncorreto": "Pense um pouco mais. A chave para diferenciar substância pura de mistura é a diversidade das moléculas presentes. Se há apenas um tipo, é pura; se há mais de um, é mistura."
+  },
+  {
+    "id": "q6",
+    "pergunta": "Qual das imagens representa uma mistura homogênea, ou seja, que possui aspecto uniforme em toda a sua extensão?",
+    "opcoes": [
+      "Imagem à esquerda (água com açúcar)",
+      "Imagem à direita (água com óleo)",
+      "Ambas as imagens",
+      "Nenhuma das imagens"
+    ],
+    "respostaCorreta": "Imagem à esquerda (água com açúcar)",
+    "imagem": "mistura_homogenea_heterogenea.png",
+    "feedbackCorreto": "Acertou! A mistura de água com açúcar, após a dissolução completa, forma uma fase única e uniforme, sendo um exemplo de mistura homogênea.",
+    "feedbackIncorreto": "Ops! A mistura homogênea é aquela que não conseguimos distinguir os componentes, formando uma fase única. A imagem à esquerda (água com açúcar dissolvido) mostra isso."
+  },
+  {
+    "id": "q7",
+    "pergunta": "A imagem mostra uma Estação de Tratamento de Água (ETA). Qual a importância dessa estação?",
+    "opcoes": [
+      "Produzir energia elétrica",
+      "Tratar esgoto doméstico",
+      "Tornar a água potável para consumo",
+      "Irrigar plantações"
+    ],
+    "respostaCorreta": "Tornar a água potável para consumo",
+    "imagem": "estacao_tratamento_agua_eta.png",
+    "feedbackCorreto": "Exatamente! As ETAs são cruciais para remover impurezas e microrganismos da água, tornando-a segura e potável para o consumo humano.",
+    "feedbackIncorreto": "Não é bem isso. A função principal de uma ETA é purificar a água que será consumida pelas pessoas, utilizando diversos métodos de separação de misturas."
+  },
+  {
+    "id": "q8",
+    "pergunta": "Qual das aplicações mostradas na imagem é um exemplo de separação de misturas no cotidiano ou na indústria?",
+    "opcoes": [
+      "Purificação de água",
+      "Reciclagem",
+      "Extração de minérios",
+      "Todas as alternativas"
+    ],
+    "respostaCorreta": "Todas as alternativas",
+    "imagem": "aplicacao_separacao_misturas.png",
+    "feedbackCorreto": "Correto! Todas as opções (purificação de água, reciclagem e extração de minérios) envolvem diferentes processos de separação de misturas para obter produtos úteis ou limpos.",
+    "feedbackIncorreto": "A resposta correta é 'Todas as alternativas'. A separação de misturas é um processo fundamental em várias áreas, desde o tratamento da água que bebemos até a reciclagem de materiais."
+  },
+  {
+    "id": "q9",
+    "pergunta": "Observe os níveis de organização biológica na imagem. Qual é a ordem correta, do mais simples ao mais complexo?",
+    "opcoes": [
+      "Célula -> Tecido -> Órgão -> Sistema -> Organismo",
+      "Organismo -> Sistema -> Órgão -> Tecido -> Célula",
+      "Tecido -> Célula -> Órgão -> Organismo -> Sistema",
+      "Célula -> Órgão -> Tecido -> Sistema -> Organismo"
+    ],
+    "respostaCorreta": "Célula -> Tecido -> Órgão -> Sistema -> Organismo",
+    "imagem": "niveis_organizacao_biologica.png",
+    "feedbackCorreto": "Parabéns! Você acertou a sequência! A vida se organiza de forma hierárquica, começando pela Célula e chegando ao Organismo.",
+    "feedbackIncorreto": "A ordem correta é do nível mais básico para o mais complexo: Célula, que forma Tecidos, que formam Órgãos, que se agrupam em Sistemas, formando um Organismo completo."
+  },
+  {
+    "id": "q10",
+    "pergunta": "A imagem ilustra algumas características dos seres vivos. Qual destas NÃO é uma característica comum a todos eles?",
+    "opcoes": [
+      "Reprodução",
+      "Crescimento",
+      "Metabolismo",
+      "Capacidade de voar"
+    ],
+    "respostaCorreta": "Capacidade de voar",
+    "imagem": "caracteristicas_seres_vivos.png",
+    "feedbackCorreto": "Isso mesmo! Reprodução, crescimento e metabolismo são características essenciais de todo ser vivo. Voar é uma capacidade de alguns, mas não de todos.",
+    "feedbackIncorreto": "Pense bem! Todos os seres vivos se reproduzem, crescem e realizam metabolismo. A capacidade de voar, por exemplo, é uma característica de apenas alguns seres vivos."
+  },
+  {
+    "id": "q11",
+    "pergunta": "A imagem destaca a célula. Por que ela é considerada a 'unidade fundamental da vida'?",
+    "opcoes": [
+      "Porque é a parte mais colorida do corpo",
+      "Porque é a única que consegue voar",
+      "Porque é a menor estrutura capaz de realizar todas as funções vitais",
+      "Porque é a maior parte de um ser vivo"
+    ],
+    "respostaCorreta": "Porque é a menor estrutura capaz de realizar todas as funções vitais",
+    "imagem": "celula_unidade_fundamental.png",
+    "feedbackCorreto": "Correto! A célula é a menor unidade que pode realizar as funções básicas da vida, como se alimentar, crescer e se reproduzir.",
+    "feedbackIncorreto": "A célula é fundamental porque, mesmo sendo pequena, ela é a base de tudo! É nela que acontecem as atividades essenciais para a vida do organismo."
+  },
+  {
+    "id": "q12",
+    "pergunta": "Observe a imagem. O que representa o 'Anabolismo' e o 'Catabolismo' na célula?",
+    "opcoes": [
+      "Anabolismo constrói, Catabolismo destrói",
+      "Anabolismo destrói, Catabolismo constrói",
+      "Ambos constroem",
+      "Ambos destroem"
+    ],
+    "respostaCorreta": "Anabolismo constrói, Catabolismo destrói",
+    "imagem": "anabolismo_catabolismo.png",
+    "feedbackCorreto": "Muito bem! O anabolismo utiliza energia para construir moléculas complexas, e o catabolismo libera energia ao quebrar moléculas complexas em mais simples.",
+    "feedbackIncorreto": "Não foi dessa vez. Pense em 'ana' como 'para cima' (construção) e 'cata' como 'para baixo' (quebra). Anabolismo constrói, Catabolismo destrói."
+  },
+  {
+    "id": "q13",
+    "pergunta": "A imagem representa um exemplo de qual nível de organização biológica?",
+    "opcoes": [
+      "Célula",
+      "Tecido",
+      "Órgão",
+      "Sistema"
+    ],
+    "respostaCorreta": "Sistema",
+    "imagem": "sistema_organico.png",
+    "feedbackCorreto": "Isso mesmo! A imagem mostra um conjunto de órgãos trabalhando juntos para uma função específica, o que caracteriza um sistema orgânico.",
+    "feedbackIncorreto": "A imagem não mostra apenas um órgão isolado, mas sim vários órgãos conectados e trabalhando em conjunto. Pense em qual nível de organização isso se encaixa."
+  },
+  {
+    "id": "q14",
+    "pergunta": "A imagem exibe um grupo de células semelhantes. O que elas formam ao se unirem e trabalharem juntas?",
+    "opcoes": [
+      "Um órgão",
+      "Um sistema",
+      "Um tecido",
+      "Um organismo"
+    ],
+    "respostaCorreta": "Um tecido",
+    "imagem": "tecido_celular.png",
+    "feedbackCorreto": "Correto! Células semelhantes que se agrupam e desempenham uma função específica formam um tecido.",
+    "feedbackIncorreto": "Um grupo de células semelhantes que se juntam para uma função específica forma um tecido. Vários tecidos diferentes podem formar um órgão."
+  },
+  {
+    "id": "q15",
+    "pergunta": "A imagem mostra a célula realizando diversas atividades. O conjunto de todas as reações químicas que ocorrem na célula para manter a vida é chamado de:",
+    "opcoes": [
+      "Fotossíntese",
+      "Respiração",
+      "Metabolismo",
+      "Digestão"
+    ],
+    "respostaCorreta": "Metabolismo",
+    "imagem": "celula_metabolismo.png",
+    "feedbackCorreto": "Acertou! O metabolismo engloba todas as transformações de matéria e energia que acontecem na célula para que ela possa viver e funcionar.",
+    "feedbackIncorreto": "Não foi dessa vez. Todas as reações de transformação de energia e matéria que acontecem dentro da célula para mantê-la viva são chamadas de metabolismo."
+  },
+  {
+    "id": "q16",
+    "pergunta": "De acordo com o organograma, 'Misturas Homogêneas' podem ser separadas por quais métodos?",
+    "opcoes": [
+      "Filtração e Peneiração",
+      "Evaporação e Destilação",
+      "Decantação e Catação",
+      "Separação Magnética e Evaporação"
+    ],
+    "respostaCorreta": "Evaporação e Destilação",
+    "imagem": "FIGURA_Q16_ORGANOGRAMA_MISTURAS.png",
+    "feedbackCorreto": "Muito bem! O organograma indica corretamente que Evaporação e Destilação são métodos para separar misturas homogêneas.",
+    "feedbackIncorreto": "Observe o organograma com atenção! Os métodos de Evaporação e Destilação são indicados como formas de separar misturas homogêneas."
+  },
+  {
+    "id": "q17",
+    "pergunta": "O organograma da UN.2 destaca quais temas principais?",
+    "opcoes": [
+      "Somente 'Classificação de Misturas'",
+      "'Classificação de Misturas' e 'Métodos de Separação de Misturas'",
+      "'Classificação de Misturas', 'Métodos de Separação de Misturas' e 'ETA'",
+      "Somente 'ETA' e 'Classificação de Misturas'"
+    ],
+    "respostaCorreta": "'Classificação de Misturas', 'Métodos de Separação de Misturas' e 'ETA'",
+    "imagem": "FIGURA_Q17_ORGANOGRAMA_UNIDADE2.png",
+    "feedbackCorreto": "Isso mesmo! O organograma da UN.2 abrange os três tópicos centrais da unidade: Classificação, Métodos de Separação e a importância da ETA.",
+    "feedbackIncorreto": "Analise o organograma completo da UN.2. Ele mostra três grandes áreas de estudo para a unidade: a Classificação de Misturas, os Métodos de Separação de Misturas e a ETA."
+  },
+  {
+    "id": "q18",
+    "pergunta": "Qual dos seguintes não é um tema principal abordado no organograma da UN.4 'Organização dos Seres Vivos'?",
+    "opcoes": [
+      "Características dos Seres-Vivos",
+      "Células e Metabolismo",
+      "Níveis de Organização dos Seres-Vivo",
+      "Ciclo da água"
+    ],
+    "respostaCorreta": "Ciclo da água",
+    "imagem": "FIGURA_Q18_ORGANOGRAMA_UNIDADE4.png",
+    "feedbackCorreto": "Acertou! O Ciclo da Água não faz parte dos temas principais do organograma da UN.4. Os outros três são focos importantes da unidade.",
+    "feedbackIncorreto": "Observe o organograma da UN.4 novamente. Os temas principais são 'Características dos Seres-Vivos', 'Células e Metabolismo' e 'Níveis de Organização dos Seres-Vivo'. 'Ciclo da água' não está lá."
+  }
+]
